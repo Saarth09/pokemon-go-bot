@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PokéGO Battle Coach</title>
+    <link rel="stylesheet" href="/report.css" />
+</head>
+<body>
+    <header class="topbar">
+        <div class="topbar-inner">
+            <div class="brand">PVP Battle Coach</div>
+            <nav class="topnav">
+                <a href="#" class="active">Rankings</a>
+                <a href="#">Team Builder</a>
+                <a href="#">Battle</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="page">
+        <section class="panel intro-panel">
+            <h1>Great League Analysis Rankings</h1>
+            <p class="muted">Upload a battle video (MP4/MOV/WEBM) and view your report in a PvPoke-style rankings layout.</p>
+
+            <form id="uploadForm" class="controls">
+                <label class="file-label" for="file">Battle Video</label>
+                <input id="file" type="file" accept="video/*" required />
+                <button class="btn-primary" type="submit">Analyze</button>
+            </form>
+
+            <div id="status" class="status"></div>
+        </section>
+
+        <section id="report" class="report"></section>
+    </main>
+
+    <script type="module" src="/main.js"></script>
+</body>
+</html>
